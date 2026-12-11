@@ -3389,4 +3389,12 @@ h2 span {
   .service-card:hover .service-image img {
     transform: none;
   }
+
+  .hero-video {
+    display: none;
+  }
+
+  .hero-media {
+    background: url('/assets/v11-hero-poster.webp') center / cover no-repeat;
+  }
 }
