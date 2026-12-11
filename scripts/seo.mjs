@@ -89,6 +89,16 @@ for (const route of routes) {
     /(<meta name="description" content=")[^"]*(")/,
     `$1${meta.description}$2`,
   );
+  // Point canonical and og:url at the specific page
+  const canonicalUrl = `https://www.thanos.in${route === '/' ? '/' : route}`;
+  html = html.replace(
+    /(<link rel="canonical" href=")[^"]*(")/,
+    `$1${canonicalUrl}$2`,
+  );
+  html = html.replace(
+    /(<meta property="og:url" content=")[^"]*(")/,
+    `$1${canonicalUrl}$2`,
+  );
   fs.writeFileSync(file, html);
   console.log(`updated SEO for ${route}`);
 }
