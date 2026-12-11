@@ -1,0 +1,439 @@
+{
+  "about.html": {
+    "title": "About Us | THANOS Technologies",
+    "description": "",
+    "h1s": [
+      "DESIGNED &amp; BUILT IN INDIA."
+    ],
+    "h2s": [
+      "BUILDING AERIAL SOLUTIONS FOR TERRESTRIAL CHALLENGES.",
+      "BUILT TO ENGINEER. BUILT TO SCALE."
+    ],
+    "h3s": [
+      "Pradeep Palelli",
+      "Prathyush Akepati",
+      "Drone Olympics Challenge",
+      "Global UAV Challenge",
+      "Business Pitching Competition",
+      "IEEE International Makers Fair",
+      "National Level Innovation Competition",
+      "Crowdfunding Product Hunt",
+      "DEFENCE &amp; RESEARCH",
+      "INDUSTRY &amp; TECHNOLOGY",
+      "AGRICULTURE &amp; RESEARCH"
+    ],
+    "images": [],
+    "hasForm": false,
+    "hasVideo": false
+  },
+  "contact.html": {
+    "title": "Contact Us | THANOS Technologies",
+    "description": "",
+    "h1s": [
+      "LET'S BUILD WHAT'S NEXT."
+    ],
+    "h2s": [
+      "LET'S BUILD WHAT'S NEXT.",
+      "GET IN TOUCH."
+    ],
+    "h3s": [
+      "Email Us",
+      "Call Us",
+      "Visit Us",
+      "Connect on Social Media"
+    ],
+    "images": [],
+    "hasForm": true,
+    "hasVideo": false
+  },
+  "contract-manufacturing.html": {
+    "title": "Contract Manufacturing | THANOS Technologies",
+    "description": "",
+    "h1s": [
+      "CONTRACT MANUFACTURING"
+    ],
+    "h2s": [
+      "FROM BRIEF TO DELIVERY",
+      "WHAT WE NEED FROM YOU",
+      "DISCUSS YOUR REQUIREMENTS."
+    ],
+    "h3s": [
+      "Requirements Review",
+      "Production Planning",
+      "Build &amp; Integration",
+      "Quality &amp; Handover",
+      "Design package",
+      "Build quantities",
+      "Quality requirements",
+      "Supply arrangements"
+    ],
+    "images": [],
+    "hasForm": false,
+    "hasVideo": false
+  },
+  "custom-drone-design.html": {
+    "title": "Custom Drone Design | THANOS Technologies",
+    "description": "",
+    "h1s": [
+      "CUSTOM DRONE DESIGN"
+    ],
+    "h2s": [
+      "FROM BRIEF TO DELIVERY",
+      "WHAT WE NEED FROM YOU",
+      "CUSTOM HEXACOPTER — TWO CONFIGURATIONS",
+      "DISCUSS YOUR REQUIREMENTS."
+    ],
+    "h3s": [
+      "Discovery",
+      "Concept Engineering",
+      "Prototype &amp; Integration",
+      "Validation",
+      "Mission and use case",
+      "Performance targets",
+      "Integration constraints",
+      "Volumes and timeline"
+    ],
+    "images": [],
+    "hasForm": false,
+    "hasVideo": false
+  },
+  "index.html": {
+    "title": "THANOS Technologies | Engineering Advanced Unmanned Systems",
+    "description": "",
+    "h1s": [
+      "ENGINEERING THE NEXT ERA OF UNMANNED SYSTEMS"
+    ],
+    "h2s": [
+      "ENGINEERED FOR EVERY MISSION.",
+      "BUILT WITH PURPOSE.",
+      "ADVANCED TECHNOLOGIES FOR NEXT-GEN UNMANNED SYSTEMS",
+      "INDIGENOUS BY DESIGN.",
+      "DESIGN &amp; MANUFACTURING SERVICES.",
+      "LET'S BUILD WHAT'S NEXT."
+    ],
+    "h3s": [
+      "DEFENCE &amp; SECURITY",
+      "AGRICULTURE",
+      "ENTERPRISE &amp; CUSTOM",
+      "GAJA–30",
+      "ULUKA–X5",
+      "SYENA–H10i",
+      "CUSTOM DRONE DESIGN",
+      "CONTRACT MANUFACTURING"
+    ],
+    "images": [],
+    "hasForm": false,
+    "hasVideo": true
+  },
+  "privacy-policy.html": {
+    "title": "Privacy Notice | THANOS Technologies",
+    "description": "",
+    "h1s": [
+      "PRIVACY NOTICE."
+    ],
+    "h2s": [
+      "Information collected",
+      "How enquiries are handled",
+      "Other services",
+      "Your choices and questions"
+    ],
+    "h3s": [],
+    "images": [],
+    "hasForm": false,
+    "hasVideo": false
+  },
+  "product-aja.html": {
+    "title": "AJA | THANOS Technologies",
+    "description": "",
+    "h1s": [
+      "AJA"
+    ],
+    "h2s": [
+      "PLATFORM SPECIFICATIONS.",
+      "MORE FROM THANOS.",
+      "LET'S TALK PLATFORMS."
+    ],
+    "h3s": [
+      "SYENA-H10i",
+      "Micro FPV - Type 2",
+      "Micro FPV - Type 1"
+    ],
+    "images": [],
+    "hasForm": false,
+    "hasVideo": false
+  },
+  "product-fpv-r2d2.html": {
+    "title": "Micro FPV - Type 2 | THANOS Technologies",
+    "description": "",
+    "h1s": [
+      "Micro FPV - Type 2"
+    ],
+    "h2s": [
+      "PLATFORM SPECIFICATIONS.",
+      "MORE FROM THANOS.",
+      "LET'S TALK PLATFORMS."
+    ],
+    "h3s": [
+      "SYENA-H10i",
+      "Micro FPV - Type 1",
+      "Uluka-X5"
+    ],
+    "images": [],
+    "hasForm": false,
+    "hasVideo": false
+  },
+  "product-fpv-uav1.html": {
+    "title": "Micro FPV - Type 1 | THANOS Technologies",
+    "description": "",
+    "h1s": [
+      "Micro FPV - Type 1"
+    ],
+    "h2s": [
+      "PLATFORM SPECIFICATIONS.",
+      "MORE FROM THANOS.",
+      "LET'S TALK PLATFORMS."
+    ],
+    "h3s": [
+      "SYENA-H10i",
+      "Micro FPV - Type 2",
+      "Uluka-X5"
+    ],
+    "images": [],
+    "hasForm": false,
+    "hasVideo": false
+  },
+  "product-gaja-20.html": {
+    "title": "Gaja-20 | THANOS Technologies",
+    "description": "",
+    "h1s": [
+      "Gaja-20"
+    ],
+    "h2s": [
+      "PLATFORM SPECIFICATIONS.",
+      "MORE FROM THANOS.",
+      "LET'S TALK PLATFORMS."
+    ],
+    "h3s": [
+      "SYENA-H10i",
+      "Micro FPV - Type 2",
+      "Micro FPV - Type 1"
+    ],
+    "images": [],
+    "hasForm": false,
+    "hasVideo": false
+  },
+  "product-gaja-30.html": {
+    "title": "Gaja-30 | THANOS Technologies",
+    "description": "",
+    "h1s": [
+      "Gaja-30"
+    ],
+    "h2s": [
+      "PLATFORM SPECIFICATIONS.",
+      "MORE FROM THANOS.",
+      "LET'S TALK PLATFORMS."
+    ],
+    "h3s": [
+      "SYENA-H10i",
+      "Micro FPV - Type 2",
+      "Micro FPV - Type 1"
+    ],
+    "images": [],
+    "hasForm": false,
+    "hasVideo": false
+  },
+  "product-hybrid-vtol.html": {
+    "title": "Hybrid VTOL Fixed Wing | THANOS Technologies",
+    "description": "",
+    "h1s": [
+      "Hybrid VTOL Fixed Wing"
+    ],
+    "h2s": [
+      "PLATFORM SPECIFICATIONS.",
+      "MORE FROM THANOS.",
+      "LET'S TALK PLATFORMS."
+    ],
+    "h3s": [
+      "SYENA-H10i",
+      "Micro FPV - Type 2",
+      "Micro FPV - Type 1"
+    ],
+    "images": [],
+    "hasForm": false,
+    "hasVideo": false
+  },
+  "product-syena-h10i.html": {
+    "title": "SYENA-H10i | THANOS Technologies",
+    "description": "",
+    "h1s": [
+      "SYENA-H10 i"
+    ],
+    "h2s": [
+      "PLATFORM SPECIFICATIONS.",
+      "MORE FROM THANOS.",
+      "LET'S TALK PLATFORMS."
+    ],
+    "h3s": [
+      "Micro FPV - Type 2",
+      "Micro FPV - Type 1",
+      "Uluka-X5"
+    ],
+    "images": [],
+    "hasForm": false,
+    "hasVideo": true
+  },
+  "product-thanos-gcs.html": {
+    "title": "THANOS GCS | THANOS Technologies",
+    "description": "",
+    "h1s": [
+      "THANOS GCS"
+    ],
+    "h2s": [
+      "PLATFORM SPECIFICATIONS.",
+      "MORE FROM THANOS.",
+      "LET'S TALK PLATFORMS."
+    ],
+    "h3s": [
+      "SYENA-H10i",
+      "Micro FPV - Type 2",
+      "Micro FPV - Type 1"
+    ],
+    "images": [],
+    "hasForm": false,
+    "hasVideo": false
+  },
+  "product-training-2kg.html": {
+    "title": "ABHYASA Mini | THANOS Technologies",
+    "description": "",
+    "h1s": [
+      "ABHYASA Mini"
+    ],
+    "h2s": [
+      "PLATFORM SPECIFICATIONS.",
+      "MORE FROM THANOS.",
+      "LET'S TALK PLATFORMS."
+    ],
+    "h3s": [
+      "SYENA-H10i",
+      "Micro FPV - Type 2",
+      "Micro FPV - Type 1"
+    ],
+    "images": [],
+    "hasForm": false,
+    "hasVideo": false
+  },
+  "product-training-35kg.html": {
+    "title": "ABHYASA | THANOS Technologies",
+    "description": "",
+    "h1s": [
+      "ABHYASA"
+    ],
+    "h2s": [
+      "PLATFORM SPECIFICATIONS.",
+      "MORE FROM THANOS.",
+      "LET'S TALK PLATFORMS."
+    ],
+    "h3s": [
+      "SYENA-H10i",
+      "Micro FPV - Type 2",
+      "Micro FPV - Type 1"
+    ],
+    "images": [],
+    "hasForm": false,
+    "hasVideo": false
+  },
+  "product-uluka-x3.html": {
+    "title": "Uluka-X3 | THANOS Technologies",
+    "description": "",
+    "h1s": [
+      "Uluka-X3"
+    ],
+    "h2s": [
+      "PLATFORM SPECIFICATIONS.",
+      "MORE FROM THANOS.",
+      "LET'S TALK PLATFORMS."
+    ],
+    "h3s": [
+      "SYENA-H10i",
+      "Micro FPV - Type 2",
+      "Micro FPV - Type 1"
+    ],
+    "images": [],
+    "hasForm": false,
+    "hasVideo": false
+  },
+  "product-uluka-x5.html": {
+    "title": "Uluka-X5 | THANOS Technologies",
+    "description": "",
+    "h1s": [
+      "Uluka-X5"
+    ],
+    "h2s": [
+      "PLATFORM SPECIFICATIONS.",
+      "MORE FROM THANOS.",
+      "LET'S TALK PLATFORMS."
+    ],
+    "h3s": [
+      "SYENA-H10i",
+      "Micro FPV - Type 2",
+      "Micro FPV - Type 1"
+    ],
+    "images": [],
+    "hasForm": false,
+    "hasVideo": false
+  },
+  "products.html": {
+    "title": "Our Products | THANOS Technologies",
+    "description": "",
+    "h1s": [
+      "ENGINEERED FOR THE MISSION."
+    ],
+    "h2s": [
+      "Surveillance",
+      "FPV",
+      "Logistics / Heavy-Lift",
+      "Agricultural Spraying",
+      "Training",
+      "Other",
+      "NEED A CUSTOM PLATFORM?"
+    ],
+    "h3s": [
+      "Uluka-X5",
+      "Uluka-X3",
+      "AJA",
+      "Micro FPV - Type 1",
+      "Micro FPV - Type 2",
+      "Gaja-20",
+      "Gaja-30",
+      "SYENA-H10i",
+      "ABHYASA Mini",
+      "ABHYASA",
+      "Hybrid VTOL Fixed Wing",
+      "THANOS GCS"
+    ],
+    "images": [],
+    "hasForm": false,
+    "hasVideo": false
+  },
+  "technology.html": {
+    "title": "Our Technology | THANOS Technologies",
+    "description": "",
+    "h1s": [
+      "ENGINEERING THE FUTURE."
+    ],
+    "h2s": [
+      "Software &amp; Firmware Integration",
+      "AI Autonomy Stack",
+      "Modular Payloads",
+      "Advanced Materials &amp; Composites",
+      "Electronic Warfare Resilience",
+      "High Performance",
+      "Advanced Battery Technologies",
+      "Swarm Systems"
+    ],
+    "h3s": [],
+    "images": [],
+    "hasForm": false,
+    "hasVideo": false
+  }
+}
