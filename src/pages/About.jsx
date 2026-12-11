@@ -138,10 +138,11 @@ export default function About() {
           <div className="about-story-body">
             <h2 id="about-story-title">Built from the airframe up.</h2>
             <p>
-              THANOS began in 2016 with a narrow problem: Indian operators needed unmanned aircraft
-              that could handle local conditions, and imported platforms rarely fit the job. The
-              company started by building its own airframes in Hyderabad and kept the engineering
-              in-house as it grew.
+              THANOS is an Indian company developing advanced unmanned systems. The work
+              started from a narrow problem: Indian operators needed unmanned aircraft that could
+              handle local conditions, and imported platforms rarely fit the job. The company
+              started by building its own airframes in Hyderabad and kept the engineering in-house
+              as it grew.
             </p>
             <p>
               Today that covers airframe design, flight control, payload integration, testing and
