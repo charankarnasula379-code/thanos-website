@@ -15,7 +15,7 @@ restrained professional cleanup where the original presentation looked machine-g
 | Routes | 21 tested routes |
 | Original copy and specs | Preserved |
 | Local assets | 34 files in `public/assets/` |
-| Original fonts | Barlow Condensed + DM Sans (Google Fonts) |
+| Original fonts | Barlow Condensed, DM Sans, Archivo, IBM Plex Mono (Google Fonts) |
 | Production build | Passing |
 | Visual QA | 105 page/viewport checks, no overflow, no broken images, no console errors |
 | Missing original asset | `favicon.ico` (404 on the original site) |
@@ -134,10 +134,13 @@ premises.
 
 ## 5. Fonts
 
-- **Barlow Condensed** — display headings.
+- **Barlow Condensed** — display headings on the rest of the site.
 - **DM Sans** — body copy, labels, buttons and navigation.
+- **Archivo** — used for the About page editorial headings, quotes and wordmarks (a geometric display face).
+- **IBM Plex Mono** — used for technical indices, years and small metadata on the About page.
 
-Both are loaded from Google Fonts exactly as on the original site. No font substitutions were made.
+All are loaded from Google Fonts. The first two are the original site fonts; the last two were added
+only for the About page overhaul, with no substitution of the original pairing.
 
 ---
 
@@ -160,6 +163,39 @@ flatter, more deliberate design:
 - The SYENA model name keeps its original lowercase `i` styling.
 - Form submission is honest: it validates, composes a `mailto:` enquiry, shows a status message and
   offers a draft link if the mail client does not open. There is no pretend backend.
+
+---
+
+## 6.1 About page overhaul (human-crafted UI/UX)
+
+The `/about` page was rebuilt as a single editorial system. It keeps the original facts but removes
+the generic dark-navy/neon-cyan treatment, AI meta-text, boxed card grids and copy repetition.
+
+- **Palette:** the About page now uses a grounded industrial palette (`#0e1012` background,
+  `#f2f2ee` primary text, `#a1a1aa` secondary text, restrained amber `#c08a4e` for key accents).
+- **Typography:** Archivo is used for editorial headings and founder quotes; IBM Plex Mono is used
+  for indices, years and small metadata. Headings are sentence-case with tight tracking instead of
+  repeated ALL-CAPS shouts.
+- **One `<h1>`:** the hero carries the single page headline; section headlines are `<h2>` and
+  subsection labels are `<h3>`.
+- **Hero:** editorial headline plus a small fact rail (Established 2016, Location, Scope) with
+  generous negative space and a structural rule.
+- **Our Story + Vision/Mission:** asymmetric 2/6/4 grid; the `2016` milestone rail, narrative and a
+  stacked Vision/Mission column separated by hairlines.
+- **Founders:** editorial portrait rows with real photos, crisp caption-style name/role and founder
+  quotes in larger editorial type; the YouTube interview links are preserved.
+- **Facility:** the real facility photo with an integrated three-metric spec bar (ISO 9001:2015,
+  10,000 sq. ft., Up to 3,000 drones per year). The fourth, non-factual filler metric was removed.
+- **Awards:** replaced equal-height boxes with a structured ledger table
+  (Year | Award & organisation | Placing). Entries are sorted 2019 → 2019 → 2018 → 2018 → 2018 → 2017.
+- **Customers:** replaced fake-button boxes with a typographic directory; each organisation name is
+  plain type (no button affordance), grouped under three category labels with dot separators, so
+  there are no orphan grid cells.
+- **Copy fixes:** removed the Company Profile / February 2026 meta-references, the "not
+  endorsements" note and the "can be upgraded" note. The legal footnote is reduced to a tiny muted
+  caption: "All organization names and trademarks belong to their respective owners."
+- **Casing:** `THANOS` is used consistently; award titles use normal casing (`Catapooolt`) and the
+  IEEE entry no longer repeats a redundant host line.
 
 ---
 
@@ -264,3 +300,16 @@ npm run preview
 ```
 
 The development server is configured for **http://localhost:3000** (`strictPort: true`).
+
+---
+
+## 11. Deployment
+
+- GitHub repository (public): https://github.com/charankarnasula379-code/thanos-website
+- Vercel project: **thanos-technologies**
+- Production URL: https://thanos-technologies.vercel.app
+
+The repository is connected to the Vercel project, so future pushes to `main` redeploy
+automatically. `vercel.json` rewrites all routes to `index.html` so React Router paths resolve
+correctly on Vercel.
+
