@@ -7,8 +7,7 @@ yarn-error.log*
 # Dependencies
 node_modules/
 
-# Build output
-dist/
+# Build output (kept in the repository so the prerendered HTML files are deployable)
 dist-ssr/
 .vite/
 
