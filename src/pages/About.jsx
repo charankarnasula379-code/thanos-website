@@ -66,7 +66,7 @@ const FOUNDERS = [
   {
     name: 'Pradeep Palelli',
     role: 'Co-founder & CEO',
-    image: '/assets/founder-pradeep.png',
+    image: '/assets/founder-pradeep.webp',
     alt: 'Pradeep Palelli, co-founder and CEO of THANOS Technologies',
     quote:
       'We started THANOS to build machines that do difficult work in Indian conditions — not to import them and put our name on the box.',
@@ -75,7 +75,7 @@ const FOUNDERS = [
   {
     name: 'Prathyush Akepati',
     role: 'Co-founder & CTO',
-    image: '/assets/founder-prathyush.png',
+    image: '/assets/founder-prathyush.webp',
     alt: 'Prathyush Akepati, co-founder and CTO of THANOS Technologies',
     quote:
       'Every platform we ship carries the same standard: it has to work when the conditions are worst and the operator is least experienced.',
@@ -230,7 +230,7 @@ export default function About() {
 
           <figure className="about-facility-media">
             <img
-              src="/assets/facility-pic-1.jpg"
+              src="/assets/facility-pic-1.webp"
               alt="THANOS Technologies manufacturing and engineering facility in Hyderabad"
               loading="lazy"
             />

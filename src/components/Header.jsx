@@ -33,7 +33,7 @@ export default function Header() {
   return (
     <header className="site-header">
       <Link className="brand" to="/" aria-label="THANOS homepage">
-        <img className="brand-logo" src="/assets/thanos-logo-white.png" alt="THANOS Technologies" />
+        <img className="brand-logo" src="/assets/thanos-logo-white.png" alt="THANOS Technologies" width="800" height="310" />
       </Link>
 
       <nav className={`nav${open ? ' open' : ''}`} id="primary-navigation">

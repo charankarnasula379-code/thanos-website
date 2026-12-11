@@ -8,7 +8,13 @@ export default function CatalogueCard({ product }) {
         <span className={`flag-badge${product.flag === 'Commercial' ? ' commercial' : ''}`}>
           {product.flag}
         </span>
-        <img src={product.image} alt={product.imageAlt} loading="lazy" />
+        <img
+          src={product.image}
+          alt={product.imageAlt}
+          width={product.imageWidth}
+          height={product.imageHeight}
+          loading="lazy"
+        />
       </div>
       <div className="card-copy">
         <h3>{product.name}</h3>

@@ -67,7 +67,7 @@ const SOLUTIONS = [
     number: '01 — DEFENCE',
     title: 'DEFENCE & SECURITY',
     copy: 'Surveillance · Tactical support · Logistics',
-    image: '/assets/gaja-20-authentic.png',
+    image: '/assets/gaja-20-authentic.webp',
     alt: 'Original THANOS gaja 20 product photograph from the June 2026 catalogue',
     to: '#platforms',
     external: false,
@@ -76,7 +76,7 @@ const SOLUTIONS = [
     number: '02 — AGRICULTURE',
     title: 'AGRICULTURE',
     copy: 'Precision spraying · Field operations',
-    image: '/assets/syena-h10i-authentic.png',
+    image: '/assets/syena-h10i-authentic.webp',
     alt: 'Original THANOS syena h10i product photograph from the June 2026 catalogue',
     to: productPath('syena-h10i'),
     external: false,
@@ -85,7 +85,7 @@ const SOLUTIONS = [
     number: '03 — ENTERPRISE',
     title: 'ENTERPRISE & CUSTOM',
     copy: 'Inspection · Custom platforms · Integration',
-    image: '/assets/hybrid-vtol-authentic.png',
+    image: '/assets/hybrid-vtol-authentic.webp',
     alt: 'Original THANOS hybrid vtol product photograph from the June 2026 catalogue',
     to: '/contact',
     external: false,
@@ -115,7 +115,7 @@ export default function Home() {
             loop
             muted
             playsInline
-            poster="/assets/v11-hero-poster.jpg"
+            poster="/assets/v11-hero-poster.webp"
             preload="metadata"
             aria-hidden="true"
           >
@@ -358,7 +358,7 @@ export default function Home() {
         <div className="service-grid">
           <Link className="service-card" to="/custom-drone-design">
             <div className="service-image">
-              <img src="/assets/custom-design-ai.jpg" alt="Conceptual UAV prototyping workbench" />
+              <img src="/assets/custom-design-ai.webp" alt="Conceptual UAV prototyping workbench" />
             </div>
             <div className="service-info">
               <div className="section-label">01 / DESIGN SERVICES</div>
@@ -377,7 +377,7 @@ export default function Home() {
           <Link className="service-card" to="/contract-manufacturing">
             <div className="service-image">
               <img
-                src="/assets/contract-manufacturing-option-b.png"
+                src="/assets/contract-manufacturing-option-b.webp"
                 alt="Concept illustration of technicians assembling multirotor UAVs across multiple workstations"
               />
             </div>

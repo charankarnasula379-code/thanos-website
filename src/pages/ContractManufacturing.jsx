@@ -47,7 +47,7 @@ export default function ContractManufacturing() {
         label="ENGINEERING SERVICES / MANUFACTURING"
         title="CONTRACT MANUFACTURING"
         intro="UAV and subsystem assembly, manufacturing integration, testing and production support to agreed design and quality requirements."
-        image="/assets/manufacturing-lab-concept.jpg"
+        image="/assets/manufacturing-lab-concept.webp"
         imageAlt="Conceptual engineering visual — not a photograph of THANOS premises"
         steps={STEPS}
         requirements={REQUIREMENTS}

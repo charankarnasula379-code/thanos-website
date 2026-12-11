@@ -11,7 +11,9 @@ export const products = {
     subtitle: 'SURVEILLANCE MULTIROTOR',
     description:
       'Uluka-series aerial platform supporting surveillance and configurable observation payloads.',
-    image: '/assets/uluka-x5-authentic.png',
+    image: '/assets/uluka-x5-authentic.webp',
+    imageWidth: 886,
+    imageHeight: 522,
     imageAlt: 'Original THANOS uluka x5 product photograph from the June 2026 catalogue',
     cardSpecs: [
       '12 kg all-up weight',
@@ -44,7 +46,9 @@ export const products = {
     subtitle: 'COMPACT SURVEILLANCE UAV',
     description:
       'Compact Uluka-series surveillance platform configurable with day and thermal imaging payloads.',
-    image: '/assets/uluka-x3-authentic.png',
+    image: '/assets/uluka-x3-authentic.webp',
+    imageWidth: 762,
+    imageHeight: 371,
     imageAlt: 'Original THANOS uluka x3 product photograph from the June 2026 catalogue',
     cardSpecs: [
       '4 kg all-up weight',
@@ -77,7 +81,9 @@ export const products = {
     subtitle: 'MAN-PORTABLE HIGH-ENDURANCE UAV',
     description:
       'Compact high-endurance man-portable multicopter for day and night observation applications.',
-    image: '/assets/aja-authentic.png',
+    image: '/assets/aja-authentic.webp',
+    imageWidth: 467,
+    imageHeight: 372,
     imageAlt: 'Original THANOS aja product photograph from the June 2026 catalogue',
     cardSpecs: [
       '8.5 kg all-up weight',
@@ -109,7 +115,9 @@ export const products = {
     label: 'DEFENCE / PRODUCT PROFILE',
     subtitle: 'MICRO FPV UAV',
     description: 'Small, high-speed first-person-view platform with live video feed.',
-    image: '/assets/micro-fpv-1-authentic.png',
+    image: '/assets/micro-fpv-1-authentic.webp',
+    imageWidth: 540,
+    imageHeight: 362,
     imageAlt: 'Original THANOS micro fpv 1 product photograph from the June 2026 catalogue',
     cardSpecs: [
       '1.2 kg all-up weight',
@@ -140,7 +148,9 @@ export const products = {
     label: 'DEFENCE / PRODUCT PROFILE',
     subtitle: 'COMPACT FPV UAV',
     description: 'Compact first-person-view multirotor from the THANOS FPV Series.',
-    image: '/assets/micro-fpv-2-authentic.png',
+    image: '/assets/micro-fpv-2-authentic.webp',
+    imageWidth: 781,
+    imageHeight: 543,
     imageAlt: 'Original THANOS micro fpv 2 product photograph from the June 2026 catalogue',
     cardSpecs: [
       '600 g all-up weight',
@@ -171,7 +181,9 @@ export const products = {
     label: 'DEFENCE / PRODUCT PROFILE',
     subtitle: 'HEAVY-LIFT MULTIROTOR',
     description: 'Gaja-series platform for mission-dependent heavy-payload applications.',
-    image: '/assets/gaja-20-authentic.png',
+    image: '/assets/gaja-20-authentic.webp',
+    imageWidth: 771,
+    imageHeight: 406,
     imageAlt: 'Original THANOS gaja 20 product photograph from the June 2026 catalogue',
     cardSpecs: [
       'Up to 20 kg payload',
@@ -202,7 +214,9 @@ export const products = {
     subtitle: 'HEAVY-LIFT MULTIROTOR',
     description:
       'Gaja-series heavy-payload multirotor developed for aerial carriage and logistics applications.',
-    image: '/assets/gaja-30-authentic.png',
+    image: '/assets/gaja-30-authentic.webp',
+    imageWidth: 775,
+    imageHeight: 448,
     imageAlt: 'Original THANOS gaja 30 product photograph from the June 2026 catalogue',
     cardSpecs: [
       'Up to 30 kg payload',
@@ -233,7 +247,9 @@ export const products = {
     subtitle: 'TYPE-CERTIFIED SPRAYING UAV',
     description:
       'DGCA type-certified agricultural spraying drone with autonomous spraying modes, terrain radar and rugged composite-metal construction.',
-    image: '/assets/syena-h10i-authentic.png',
+    image: '/assets/syena-h10i-authentic.webp',
+    imageWidth: 589,
+    imageHeight: 277,
     imageAlt: 'THANOS SYENA-H10i',
     badge: '✓ DGCA TYPE CERTIFIED',
     cardSpecs: [
@@ -269,7 +285,9 @@ export const products = {
     label: 'TRAINING / PRODUCT PROFILE',
     subtitle: 'TRAINING UAV',
     description: 'Compact quadcopter suitable for hands-on UAV training and familiarization.',
-    image: '/assets/training-mini-authentic.png',
+    image: '/assets/training-mini-authentic.webp',
+    imageWidth: 464,
+    imageHeight: 393,
     imageAlt: 'Original THANOS training mini product photograph from the June 2026 catalogue',
     cardSpecs: [
       '2 kg all-up weight',
@@ -297,7 +315,9 @@ export const products = {
     label: 'TRAINING / PRODUCT PROFILE',
     subtitle: 'TRAINING UAV',
     description: 'Larger training UAV from the THANOS June 2026 product catalogue.',
-    image: '/assets/training-main-authentic.png',
+    image: '/assets/training-main-authentic.webp',
+    imageWidth: 529,
+    imageHeight: 403,
     imageAlt: 'Original THANOS training main product photograph from the June 2026 catalogue',
     cardSpecs: [
       '3.5 kg all-up weight',
@@ -326,7 +346,9 @@ export const products = {
     subtitle: 'HYBRID VTOL PLATFORM',
     description:
       'Vertical take-off and landing fixed-wing unmanned aircraft concept described in the 2026 catalogue.',
-    image: '/assets/hybrid-vtol-authentic.png',
+    image: '/assets/hybrid-vtol-authentic.webp',
+    imageWidth: 769,
+    imageHeight: 318,
     imageAlt: 'Original THANOS hybrid vtol product photograph from the June 2026 catalogue',
     cardSpecs: [
       '25 kg all-up weight',
@@ -359,7 +381,9 @@ export const products = {
     subtitle: 'GROUND CONTROL STATION',
     description:
       'Compact portable UAV ground-control station for telemetry, mission control and real-time video streaming.',
-    image: '/assets/thanos-gcs-authentic.png',
+    image: '/assets/thanos-gcs-authentic.webp',
+    imageWidth: 509,
+    imageHeight: 679,
     imageAlt: 'Original THANOS thanos gcs product photograph from the June 2026 catalogue',
     cardSpecs: [
       'Up to Intel i7 processor',

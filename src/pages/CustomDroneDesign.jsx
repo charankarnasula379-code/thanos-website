@@ -37,7 +37,7 @@ export default function CustomDroneDesign() {
         label="ENGINEERING SERVICES / CUSTOM DEVELOPMENT"
         title="CUSTOM DRONE DESIGN"
         intro="Application-specific UAV design, development, prototyping and integration, tailored to defined mission requirements."
-        image="/assets/design-lab-concept.jpg"
+        image="/assets/design-lab-concept.webp"
         imageAlt="Conceptual engineering visual — not a photograph of THANOS premises"
         steps={STEPS}
         requirements={REQUIREMENTS}

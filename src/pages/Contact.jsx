@@ -115,7 +115,7 @@ export default function Contact() {
         </div>
         <img
           className="contact-aerial"
-          src="/assets/contact-us-aerial.jpg"
+          src="/assets/contact-us-aerial.webp"
           alt="THANOS agricultural drone fleet and team in an outdoor demonstration"
         />
       </section>
