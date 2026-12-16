@@ -139,20 +139,27 @@ export default function About() {
       />
 
       <section className="catalog-hero about-hero">
-        <div className="about-hero-layout">
-          <div className="about-hero-main">
-            <p className="mono-label">About / THANOS Technologies</p>
-            <h1>Indigenous aerospace engineering, field-proven since 2016.</h1>
-          </div>
-          <div className="about-hero-aside">
+        <div className="about-hero-inner">
+          <p className="mono-label">About / THANOS Technologies</p>
+          <h1>Indigenous aerospace engineering.</h1>
+          <svg className="about-hero-curve" viewBox="0 0 1200 140" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M 40 120 C 260 24 940 24 1160 120" />
+          </svg>
+          <div className="about-hero-copy">
             <p>
               THANOS Technologies designs, tests and manufactures unmanned aircraft in-house —
               airframes, flight control, payloads and production under one roof in Hyderabad, India.
             </p>
             <p>
-              The work is grounded in full-stack engineering: airframes, electronics, flight systems,
-              payload integration, testing and production under one operating discipline.
+              Field-proven since 2016, our work is grounded in full-stack engineering: airframes,
+              electronics, flight systems, payload integration, testing and production under one
+              operating discipline.
             </p>
+          </div>
+          <div className="about-hero-meta">
+            <span>Hyderabad, India</span>
+            <span>Est. 2016</span>
+            <span>ISO 9001:2015</span>
           </div>
         </div>
       </section>

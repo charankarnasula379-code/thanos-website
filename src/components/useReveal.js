@@ -26,6 +26,7 @@ const SELECTORS = [
   '.compare-table',
   '.about-hero-top > *',
   '.about-hero-main > *',
+  '.about-hero-inner > *',
   '.about-founders-grid > article',
   '.about-awards-head > *',
   '.award-list li',
@@ -33,6 +34,7 @@ const SELECTORS = [
   '.about-orgs-col',
   '.about-closing-inner > *',
   '.contact-section > *',
+  '.variant-fields > *',
   '.not-found > *',
 ];
 

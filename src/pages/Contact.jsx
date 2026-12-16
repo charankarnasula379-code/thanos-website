@@ -3,12 +3,95 @@ import { useSearchParams } from 'react-router-dom';
 import PageMeta from '../components/PageMeta';
 import { products } from '../data/products';
 
-const ENQUIRY_TYPES = [
-  { value: 'Platform Procurement', label: 'Platform Procurement' },
-  { value: 'Custom UAV Design', label: 'Custom UAV Design' },
-  { value: 'Contract Manufacturing', label: 'Contract Manufacturing' },
-  { value: 'General Enquiry', label: 'General Enquiry' },
-];
+const FORM_VARIANTS = {
+  'Platform Procurement': {
+    intake: 'Procurement Intake',
+    title: 'Request a platform quote.',
+    intro: 'Tell us the platform role, quantity and operating conditions. We will route the request to the right technical or commercial desk.',
+    briefLabel: 'Procurement brief',
+    briefPlaceholder: 'Application, deployment environment, quantity, timeline and any interface requirements.',
+    showProducts: true,
+    fields: [
+      {
+        name: 'application',
+        label: 'Primary application',
+        placeholder: 'Surveillance, logistics, agriculture, training, other',
+      },
+      { name: 'quantity', label: 'Expected quantity', placeholder: 'Prototype batch or production volume' },
+      {
+        name: 'operatingEnvironment',
+        label: 'Operating environment',
+        placeholder: 'Terrain, climate, altitude, deployment constraints',
+      },
+    ],
+  },
+  'Custom UAV Design': {
+    intake: 'Custom Design Intake',
+    title: 'Define the mission first.',
+    intro: 'Share the application and constraints. Our design team will assess architecture, integration feasibility and the next engineering step.',
+    briefLabel: 'Mission outline',
+    briefPlaceholder: 'What must the aircraft do, and what constraints should the design account for?',
+    showProducts: false,
+    fields: [
+      { name: 'mission', label: 'Mission and use case', placeholder: 'Operating environment and intended application' },
+      {
+        name: 'performanceTargets',
+        label: 'Performance targets',
+        placeholder: 'Payload, endurance, range and environmental requirements',
+      },
+      {
+        name: 'integrationConstraints',
+        label: 'Integration constraints',
+        placeholder: 'Sensors, communication interfaces and software requirements',
+      },
+      {
+        name: 'volumeTimeline',
+        label: 'Volumes and timeline',
+        placeholder: 'Prototype quantity, production plans and schedule',
+      },
+    ],
+  },
+  'Contract Manufacturing': {
+    intake: 'Manufacturing Intake',
+    title: 'Send the build requirement.',
+    intro: 'Provide the design package, quantities and acceptance criteria. We will review sourcing, assembly and production readiness.',
+    briefLabel: 'Build brief',
+    briefPlaceholder: 'Assembly scope, special processes, documentation and delivery expectations.',
+    showProducts: false,
+    fields: [
+      { name: 'designPackage', label: 'Design package', placeholder: 'CAD files, drawings, revisions, BOM and assembly requirements' },
+      { name: 'buildQuantities', label: 'Build quantities', placeholder: 'Prototype batch, target volume and production schedule' },
+      {
+        name: 'qualityRequirements',
+        label: 'Quality requirements',
+        placeholder: 'Inspection criteria, testing protocols, traceability and acceptance process',
+      },
+      {
+        name: 'supplyArrangements',
+        label: 'Supply arrangements',
+        placeholder: 'Customer-supplied parts, sourcing constraints and lead times',
+      },
+    ],
+  },
+  'General Enquiry': {
+    intake: 'General Enquiry',
+    title: 'Start a conversation.',
+    intro: 'For business, technical or partnership questions, send the context below and we will direct it to the right team.',
+    briefLabel: 'Your enquiry',
+    briefPlaceholder: 'Tell us what you need and how THANOS Technologies can help.',
+    showProducts: false,
+    fields: [
+      {
+        name: 'enquiryTopic',
+        label: 'Enquiry subject',
+        type: 'select',
+        options: ['Business enquiry', 'Technical question', 'Partnership', 'Other'],
+      },
+    ],
+  },
+};
+
+const ENQUIRY_TYPES = Object.keys(FORM_VARIANTS).map((value) => ({ value, label: value }));
 
 const EMPTY_FORM = {
   name: '',
@@ -16,6 +99,18 @@ const EMPTY_FORM = {
   email: '',
   phone: '',
   enquiry: 'Platform Procurement',
+  application: '',
+  quantity: '',
+  operatingEnvironment: '',
+  mission: '',
+  performanceTargets: '',
+  integrationConstraints: '',
+  volumeTimeline: '',
+  designPackage: '',
+  buildQuantities: '',
+  qualityRequirements: '',
+  supplyArrangements: '',
+  enquiryTopic: '',
   message: '',
   website: '',
 };
@@ -57,6 +152,8 @@ export default function Contact() {
   );
   const [status, setStatus] = useState({ tone: '', message: '', mailto: '' });
 
+  const variant = FORM_VARIANTS[form.enquiry] || FORM_VARIANTS['Platform Procurement'];
+
   useEffect(() => {
     if (productSlug && products[productSlug]) {
       setSelectedProducts((current) => (current.includes(productSlug) ? current : [...current, productSlug]));
@@ -67,6 +164,10 @@ export default function Contact() {
     const next = enquiryFromParams(typeParam, service, productSlug);
     setForm((current) => (current.enquiry === next ? current : { ...current, enquiry: next }));
   }, [typeParam, service, productSlug]);
+
+  useEffect(() => {
+    setStatus({ tone: '', message: '', mailto: '' });
+  }, [form.enquiry]);
 
   const productReference = useMemo(
     () => selectedProducts.map((slug) => products[slug]?.name).filter(Boolean).join(', '),
@@ -88,15 +189,19 @@ export default function Contact() {
     if (form.website) return;
 
     const subject = `Website enquiry — ${form.enquiry}${productReference ? ` — ${productReference}` : ''}`;
+    const detailLines = variant.fields
+      .filter((field) => form[field.name])
+      .map((field) => `${field.label}: ${form[field.name]}`);
     const lines = [
       `Name: ${form.name}`,
       `Company: ${form.company || '—'}`,
       `Email: ${form.email}`,
       `Phone: ${form.phone || '—'}`,
       `Enquiry type: ${form.enquiry}`,
+      ...detailLines,
       productReference ? `Platforms: ${productReference}` : null,
       '',
-      'Mission / project brief:',
+      `${variant.briefLabel}:`,
       form.message,
     ].filter((line) => line !== null);
 
@@ -156,10 +261,11 @@ export default function Contact() {
             </div>
           </div>
 
-          <form className="contact-form" onSubmit={handleSubmit}>
+          <form className="contact-form" data-enquiry={form.enquiry} onSubmit={handleSubmit}>
             <div className="form-head">
-              <p className="mono-label">Procurement Intake</p>
-              <h2>Start an enquiry</h2>
+              <p className="mono-label">{variant.intake}</p>
+              <h2>{variant.title}</h2>
+              <p className="form-intro">{variant.intro}</p>
             </div>
 
             <div className="enquiry-type-tabs" role="radiogroup" aria-label="Enquiry type">
@@ -177,7 +283,7 @@ export default function Contact() {
               ))}
             </div>
 
-            {productReference ? (
+            {variant.showProducts && productReference ? (
               <p className="form-reference">
                 <span className="mono-label">Selected platform</span>
                 <span>{productReference}</span>
@@ -210,26 +316,54 @@ export default function Contact() {
               </label>
             </div>
 
-            <fieldset className="product-chips">
-              <legend className="field-label">Platforms of interest (optional)</legend>
-              <div className="chip-grid">
-                {Object.values(products).map((item) => (
-                  <button
-                    key={item.slug}
-                    className="chip"
-                    type="button"
-                    aria-pressed={selectedProducts.includes(item.slug)}
-                    onClick={() => toggleProduct(item.slug)}
-                  >
-                    {item.name}
-                  </button>
+            <div className="variant-fields" key={form.enquiry}>
+              <p className="variant-label">Enquiry-specific details</p>
+              <div className="form-grid">
+                {variant.fields.map((field) => (
+                  <label key={field.name}>
+                    <span className="field-label">{field.label}</span>
+                    {field.type === 'select' ? (
+                      <select name={field.name} value={form[field.name]} onChange={update}>
+                        <option value="" disabled>Select a subject</option>
+                        {field.options.map((option) => (
+                          <option key={option} value={option}>{option}</option>
+                        ))}
+                      </select>
+                    ) : (
+                      <input
+                        name={field.name}
+                        value={form[field.name]}
+                        onChange={update}
+                        placeholder={field.placeholder}
+                      />
+                    )}
+                  </label>
                 ))}
               </div>
-            </fieldset>
+            </div>
+
+            {variant.showProducts ? (
+              <fieldset className="product-chips">
+                <legend className="field-label">Platforms of interest (optional)</legend>
+                <div className="chip-grid">
+                  {Object.values(products).map((item) => (
+                    <button
+                      key={item.slug}
+                      className="chip"
+                      type="button"
+                      aria-pressed={selectedProducts.includes(item.slug)}
+                      onClick={() => toggleProduct(item.slug)}
+                    >
+                      {item.name}
+                    </button>
+                  ))}
+                </div>
+              </fieldset>
+            ) : null}
 
             <label>
-              <span className="field-label">Mission / project brief</span>
-              <textarea name="message" rows="7" required value={form.message} onChange={update} placeholder="Application, payload/range needs, operating environment, quantity, timeline." />
+              <span className="field-label">{variant.briefLabel}</span>
+              <textarea name="message" rows="7" required value={form.message} onChange={update} placeholder={variant.briefPlaceholder} />
             </label>
 
             <p className="form-note">
