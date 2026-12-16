@@ -16,6 +16,7 @@ const routes = [
   ['about', '/about'],
   ['technology', '/technology'],
   ['products', '/products'],
+  ['compare', '/products/compare?ids=uluka-x5,gaja-30,syena-h10i'],
   ...productRoutes,
   ['custom-drone-design', '/custom-drone-design'],
   ['contract-manufacturing', '/contract-manufacturing'],

@@ -1,4 +1,4 @@
-import PageMeta from '../components/PageMeta';
+﻿import PageMeta from '../components/PageMeta';
 
 const AWARDS = [
   {
@@ -83,6 +83,53 @@ const FOUNDERS = [
   },
 ];
 
+const MILESTONES = [
+  {
+    year: '2016',
+    title: 'Founded in Hyderabad',
+    detail:
+      'THANOS Technologies established with a focus on indigenous unmanned aerial systems and in-house engineering and production.',
+  },
+  {
+    year: '2017',
+    title: 'National Level Innovation Competition, NIRD',
+    detail: 'First Prize.',
+  },
+  {
+    year: '2018',
+    title: 'Industry and maker recognition',
+    detail:
+      'Second Position at SMC–ISB, IEEE International Makers Fair and Catapooolt Crowdfunding Product Hunt.',
+  },
+  {
+    year: '2019',
+    title: 'Defence and aerospace recognition',
+    detail:
+      'First Prize at the Drone Olympics Challenge, Ministry of Defence, India; Official Recognition at Global UAV Challenge, Aero India Show.',
+  },
+  {
+    year: 'Present',
+    title: 'Design, testing and production under one roof',
+    detail:
+      'Platforms across defence, agriculture, surveillance, logistics and custom applications, supported by ISO 9001:2015 processes and DGCA type-certified UAV capability.',
+  },
+];
+
+const PRINCIPLES = [
+  {
+    title: 'Full-stack ownership',
+    copy: 'Airframe, electronics, firmware, integration and testing are handled with direct engineering accountability.',
+  },
+  {
+    title: 'Mission-first reliability',
+    copy: 'Platforms are designed around operating conditions, payload duty and maintainability—not demonstration-only performance.',
+  },
+  {
+    title: 'Built for Indian field conditions',
+    copy: 'Design decisions account for heat, dust, terrain, operator workflows and service realities in deployment.',
+  },
+];
+
 export default function About() {
   return (
     <>
@@ -91,147 +138,58 @@ export default function About() {
         description="THANOS Technologies is an Indian unmanned systems manufacturer in Hyderabad. In-house design, testing and production for defence, agriculture, surveillance and logistics."
       />
 
-      <div className="about-v2">
-        <header className="about-hero">
-          <div className="about-hero-top">
-            <span className="about-index">About / THANOS</span>
-            <span className="about-index">Hyderabad, Telangana</span>
-          </div>
-
+      <section className="catalog-hero about-hero">
+        <div className="about-hero-layout">
           <div className="about-hero-main">
-            <h1>Indigenous unmanned systems, engineered in Hyderabad.</h1>
-
-            <div className="about-hero-aside">
-              <p>
-                THANOS Technologies designs, tests and manufactures unmanned aircraft in-house —
-                airframes, flight control, payloads and production under one roof.
-              </p>
-              <dl className="about-hero-meta">
-                <div>
-                  <dt>Established</dt>
-                  <dd>2016</dd>
-                </div>
-                <div>
-                  <dt>Location</dt>
-                  <dd>Hyderabad, India</dd>
-                </div>
-                <div>
-                  <dt>Scope</dt>
-                  <dd>Design, testing, production</dd>
-                </div>
-              </dl>
-            </div>
+            <p className="mono-label">About / THANOS Technologies</p>
+            <h1>Indigenous aerospace engineering, field-proven since 2016.</h1>
           </div>
-        </header>
-
-        <section className="about-story" aria-labelledby="about-story-title">
-          <div className="about-story-rail">
-            <span className="about-index">01 / Story</span>
-            <span className="about-year">2016</span>
-            <p className="about-rail-note">
-              Founded in Hyderabad.
-              <br />
-              Engineering and production under one roof.
-            </p>
-          </div>
-
-          <div className="about-story-body">
-            <h2 id="about-story-title">Built from the airframe up.</h2>
+          <div className="about-hero-aside">
             <p>
-              THANOS is an Indian company developing advanced unmanned systems. The work
-              started from a narrow problem: Indian operators needed unmanned aircraft that could
-              handle local conditions, and imported platforms rarely fit the job. The company
-              started by building its own airframes in Hyderabad and kept the engineering in-house
-              as it grew.
+              THANOS Technologies designs, tests and manufactures unmanned aircraft in-house —
+              airframes, flight control, payloads and production under one roof in Hyderabad, India.
             </p>
             <p>
-              Today that covers airframe design, flight control, payload integration, testing and
-              production. Our platforms serve agriculture, defence, surveillance, logistics and
-              custom applications, with each system specified around the mission rather than adapted
-              from a generic catalogue.
-            </p>
-            <p>
-              The team stays deliberately close to the field. The engineers who design a platform
-              also support it once it is in service, which keeps the feedback loop short and the next
-              revision honest.
+              The work is grounded in full-stack engineering: airframes, electronics, flight systems,
+              payload integration, testing and production under one operating discipline.
             </p>
           </div>
+        </div>
+      </section>
 
-          <div className="about-vm">
-            <article>
-              <span className="about-index">Vision</span>
-              <h3>Systems India can rely on.</h3>
-              <p>
-                An Indian unmanned-systems company that defence, industry and agriculture can depend
-                on for machines designed here, built here and supported here.
-              </p>
-            </article>
-            <article>
-              <span className="about-index">Mission</span>
-              <h3>Build, prove, stand behind.</h3>
-              <p>
-                Design and manufacture dependable unmanned aircraft in Hyderabad, prove them under
-                real operating conditions, and support every unit in service with the engineers who
-                built it.
-              </p>
-            </article>
+      <section className="section light-surface credentials-ledger">
+        <div className="section-head-row">
+          <div>
+            <p className="mono-label">Credentials &amp; Compliance</p>
+            <h2>Verified operating foundation.</h2>
           </div>
-        </section>
-
-        <section className="about-founders" aria-labelledby="about-founders-title">
-          <div className="about-section-head">
-            <span className="about-index">02 / Founders</span>
-            <div>
-              <h2 id="about-founders-title">Led by the engineers who built it.</h2>
-              <p>
-                THANOS is run by its founders, not a distant management layer. Both remain directly
-                involved in the platforms, the production line and the field support behind them.
-              </p>
-            </div>
+        </div>
+        <div className="credentials-grid">
+          <div className="credential">
+            <span className="credential-value">Est. 2016</span>
+            <span className="credential-label">Indigenous UAV R&amp;D and field deployment</span>
           </div>
-
-          <div className="founder-list">
-            {FOUNDERS.map((founder) => (
-              <article className="founder-profile" key={founder.name}>
-                <figure>
-                  <img src={founder.image} alt={founder.alt} loading="lazy" />
-                  <figcaption>
-                    <strong className="founder-name">{founder.name}</strong>
-                    <span className="founder-role">{founder.role}</span>
-                  </figcaption>
-                </figure>
-                <div>
-                  <blockquote className="founder-quote">“{founder.quote}”</blockquote>
-                  <a
-                    className="founder-link"
-                    href={founder.video}
-                    rel="noopener noreferrer"
-                    target="_blank"
-                  >
-                    Watch founder interview <span aria-hidden="true">↗</span>
-                  </a>
-                </div>
-              </article>
-            ))}
+          <div className="credential">
+            <span className="credential-value">ISO 9001:2015</span>
+            <span className="credential-label">Certified quality management</span>
           </div>
-        </section>
-
-        <section className="about-facility" aria-labelledby="about-facility-title">
-          <div className="about-section-head">
-            <span className="about-index">03 / Facility</span>
-            <div>
-              <h2 id="about-facility-title">One facility, from prototype to production.</h2>
-              <p>
-                Our facility in IDA Jeedimetla, Hyderabad brings design, assembly, testing and quality
-                control into a single operation.
-              </p>
-            </div>
+          <div className="credential">
+            <span className="credential-value">DGCA Type Certified</span>
+            <span className="credential-label">Regulatory-cleared aerial platform capability (SYENA-H10i)</span>
           </div>
+          <div className="credential">
+            <span className="credential-value">Hyderabad, India</span>
+            <span className="credential-label">In-house design, integration, testing and manufacturing</span>
+          </div>
+        </div>
+      </section>
 
-          <figure className="about-facility-media">
+      <section className="section light-surface facility-band">
+        <div className="facility-layout">
+          <figure className="facility-media">
             <img
               src="/assets/facility-pic-1.webp"
-              alt="THANOS Technologies manufacturing and engineering facility in Hyderabad"
+              alt="THANOS manufacturing and engineering facility in Hyderabad"
               loading="lazy"
             />
             <figcaption>
@@ -239,41 +197,63 @@ export default function About() {
               <span>IDA Jeedimetla, Hyderabad</span>
             </figcaption>
           </figure>
-
-          <dl className="about-specbar">
-            <div>
-              <dt>Quality system</dt>
-              <dd>
-                <span className="spec-value">ISO 9001:2015</span>
-                <span className="spec-note">Certified quality management</span>
-              </dd>
-            </div>
-            <div>
-              <dt>Facility area</dt>
-              <dd>
-                <span className="spec-value">10,000 sq. ft.</span>
-                <span className="spec-note">Design, assembly and testing</span>
-              </dd>
-            </div>
-            <div>
-              <dt>Annual capacity</dt>
-              <dd>
-                <span className="spec-value">Up to 3,000</span>
-                <span className="spec-note">Drones per year</span>
-              </dd>
-            </div>
-          </dl>
-        </section>
-
-        <section className="about-awards" aria-labelledby="about-awards-title">
-          <div className="about-section-head">
-            <span className="about-index">04 / Recognition</span>
-            <div>
-              <h2 id="about-awards-title">Competitions and honours.</h2>
-              <p>Results from national defence, innovation and startup competitions.</p>
+          <div className="facility-copy">
+            <p className="mono-label">Facility</p>
+            <h2>One facility, from prototype to production.</h2>
+            <p>
+              Our facility in IDA Jeedimetla, Hyderabad brings design, assembly, testing and quality
+              control into a single operation.
+            </p>
+            <div className="facility-specs">
+              <div>
+                <span className="facility-spec-value">10,000 sq. ft.</span>
+                <span className="facility-spec-label">Design, assembly and testing</span>
+              </div>
+              <div>
+                <span className="facility-spec-value">Up to 3,000</span>
+                <span className="facility-spec-label">Drones per year</span>
+              </div>
+              <div>
+                <span className="facility-spec-value">ISO 9001:2015</span>
+                <span className="facility-spec-label">Certified quality management</span>
+              </div>
             </div>
           </div>
+        </div>
+      </section>
 
+      <section className="section about-timeline">
+        <div className="section-head-row">
+          <div>
+            <p className="mono-label">Engineering Timeline</p>
+            <h2>Built over a decade, not a launch cycle.</h2>
+          </div>
+          <p className="section-note">
+            Milestones below reflect verified recognition and company information present in THANOS materials.
+          </p>
+        </div>
+        <div className="timeline-ledger">
+          {MILESTONES.map((item) => (
+            <article className="timeline-row" key={item.year + item.title}>
+              <div className="timeline-year">{item.year}</div>
+              <div className="timeline-body">
+                <h3>{item.title}</h3>
+                <p>{item.detail}</p>
+              </div>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      <section className="section light-surface recognition-ledger">
+        <div className="section-head-row">
+          <div>
+            <p className="mono-label">Recognition</p>
+            <h2>Competitions and honours.</h2>
+          </div>
+          <p className="section-note">Results from national defence, innovation and startup competitions.</p>
+        </div>
+        <div className="compare-scroll">
           <table className="award-ledger">
             <thead>
               <tr>
@@ -290,51 +270,104 @@ export default function About() {
                     <span className="award-title">{award.title}</span>
                     <span className="award-org">{award.organisation}</span>
                   </td>
-                  <td>
-                    <span
-                      className={`award-placing${award.placing === 'First Prize' ? ' is-first' : ''}`}
-                    >
-                      {award.placing}
-                    </span>
-                  </td>
+                  <td>{award.placing}</td>
                 </tr>
               ))}
             </tbody>
           </table>
-        </section>
+        </div>
+      </section>
 
-        <section className="about-organisations" aria-labelledby="about-organisations-title">
-          <div className="about-section-head">
-            <span className="about-index">05 / Organisations</span>
-            <div>
-              <h2 id="about-organisations-title">
-                Worked with across defence, industry and agriculture.
-              </h2>
-              <p>
-                Organisations we have worked with across India’s defence laboratories, industrial
-                leaders and agricultural research institutions.
-              </p>
-            </div>
+      <section className="section about-organisations">
+        <div className="section-head-row">
+          <div>
+            <p className="mono-label">Organisations</p>
+            <h2>Worked with across defence, industry and agriculture.</h2>
           </div>
-
-          <div className="org-directory">
-            {ORGANISATIONS.map((group) => (
-              <div className="org-row" key={group.title}>
-                <h3>{group.title}</h3>
-                <ul>
-                  {group.items.map((item) => (
-                    <li key={item}>{item}</li>
-                  ))}
-                </ul>
-              </div>
-            ))}
-          </div>
-
-          <p className="about-legal">
-            All organization names and trademarks belong to their respective owners.
+          <p className="section-note">
+            Organisations we have worked with across India’s defence laboratories, industrial leaders
+            and agricultural research institutions.
           </p>
-        </section>
-      </div>
+        </div>
+        <div className="org-directory">
+          {ORGANISATIONS.map((group) => (
+            <article className="org-row" key={group.title}>
+              <h3>{group.title}</h3>
+              <ul>
+                {group.items.map((item) => (
+                  <li key={item}>{item}</li>
+                ))}
+              </ul>
+            </article>
+          ))}
+        </div>
+        <p className="org-legal">
+          All organization names and trademarks belong to their respective owners.
+        </p>
+      </section>
+
+      <section className="section light-surface founder-section">
+        <div className="section-head-row">
+          <div>
+            <p className="mono-label">Founders</p>
+            <h2>Led by the engineers who built it.</h2>
+          </div>
+          <p className="section-note">
+            THANOS is run by its founders, not a distant management layer. Both remain directly
+            involved in the platforms, the production line and the field support behind them.
+          </p>
+        </div>
+        <div className="founder-list">
+          {FOUNDERS.map((founder) => (
+            <article className="founder-profile" key={founder.name}>
+              <figure className="founder-media">
+                <img src={founder.image} alt={founder.alt} loading="lazy" />
+                <figcaption>
+                  <strong>{founder.name}</strong>
+                  <span>{founder.role}</span>
+                </figcaption>
+              </figure>
+              <div className="founder-copy">
+                <blockquote>{founder.quote}</blockquote>
+                <a href={founder.video} rel="noopener noreferrer" target="_blank">
+                  Watch founder interview
+                </a>
+              </div>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      <section className="section light-surface about-principles">
+        <div className="section-head-row">
+          <div>
+            <p className="mono-label">Engineering Principles</p>
+            <h2>How the systems are built.</h2>
+          </div>
+        </div>
+        <div className="principles-grid">
+          {PRINCIPLES.map((item) => (
+            <article className="principle" key={item.title}>
+              <h3>{item.title}</h3>
+              <p>{item.copy}</p>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      <section className="section about-closing">
+        <div className="about-closing-inner">
+          <p className="mono-label">Work With THANOS</p>
+          <h2>Discuss a platform, programme, or manufacturing requirement.</h2>
+          <p>
+            We work with defence, agricultural, enterprise and institutional teams on product
+            procurement, custom UAV development and contract manufacturing.
+          </p>
+          <a className="btn btn-primary" href="/contact">
+            Contact the team
+          </a>
+        </div>
+      </section>
     </>
   );
 }

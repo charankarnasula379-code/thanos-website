@@ -9,6 +9,7 @@ const ROUTES = [
   '/about',
   '/technology',
   '/products',
+  '/products/compare',
   '/products/uluka-x5',
   '/products/uluka-x3',
   '/products/aja',

@@ -25,6 +25,11 @@ const BASE_META = {
     description:
       'Explore THANOS Technologies drone platforms: surveillance, FPV, heavy-lift logistics, agricultural spraying, training and ground control systems.',
   },
+  '/products/compare': {
+    title: 'Compare Platforms | THANOS Technologies',
+    description:
+      'Compare THANOS unmanned platforms side by side: payload, flight time, range, certification and specifications.',
+  },
   '/contact': {
     title: 'Contact Us | THANOS Technologies',
     description:

@@ -3,6 +3,7 @@
     { "source": "/about", "destination": "/about.html" },
     { "source": "/technology", "destination": "/technology.html" },
     { "source": "/products", "destination": "/products.html" },
+    { "source": "/products/compare", "destination": "/products/compare.html" },
     { "source": "/products/uluka-x5", "destination": "/products/uluka-x5.html" },
     { "source": "/products/uluka-x3", "destination": "/products/uluka-x3.html" },
     { "source": "/products/aja", "destination": "/products/aja.html" },

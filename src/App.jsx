@@ -4,6 +4,7 @@ import Home from './pages/Home';
 import About from './pages/About';
 import Technology from './pages/Technology';
 import Products from './pages/Products';
+import Compare from './pages/Compare';
 import ProductDetail from './pages/ProductDetail';
 import CustomDroneDesign from './pages/CustomDroneDesign';
 import ContractManufacturing from './pages/ContractManufacturing';
@@ -32,6 +33,7 @@ export default function App() {
         <Route path="/technology.html" element={<Navigate to="/technology" replace />} />
         <Route path="/products" element={<Products />} />
         <Route path="/products.html" element={<Navigate to="/products" replace />} />
+        <Route path="/products/compare" element={<Compare />} />
         <Route path="/products/:slug" element={<ProductDetail />} />
         {legacyProductRoutes}
         <Route path="/custom-drone-design" element={<CustomDroneDesign />} />
