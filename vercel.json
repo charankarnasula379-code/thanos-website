@@ -1,25 +1,3 @@
 {
-  "rewrites": [
-    { "source": "/about", "destination": "/about.html" },
-    { "source": "/technology", "destination": "/technology.html" },
-    { "source": "/products", "destination": "/products.html" },
-    { "source": "/products/compare", "destination": "/products/compare.html" },
-    { "source": "/products/uluka-x5", "destination": "/products/uluka-x5.html" },
-    { "source": "/products/uluka-x3", "destination": "/products/uluka-x3.html" },
-    { "source": "/products/aja", "destination": "/products/aja.html" },
-    { "source": "/products/fpv-uav1", "destination": "/products/fpv-uav1.html" },
-    { "source": "/products/fpv-r2d2", "destination": "/products/fpv-r2d2.html" },
-    { "source": "/products/gaja-20", "destination": "/products/gaja-20.html" },
-    { "source": "/products/gaja-30", "destination": "/products/gaja-30.html" },
-    { "source": "/products/syena-h10i", "destination": "/products/syena-h10i.html" },
-    { "source": "/products/training-2kg", "destination": "/products/training-2kg.html" },
-    { "source": "/products/training-35kg", "destination": "/products/training-35kg.html" },
-    { "source": "/products/hybrid-vtol", "destination": "/products/hybrid-vtol.html" },
-    { "source": "/products/thanos-gcs", "destination": "/products/thanos-gcs.html" },
-    { "source": "/custom-drone-design", "destination": "/custom-drone-design.html" },
-    { "source": "/contract-manufacturing", "destination": "/contract-manufacturing.html" },
-    { "source": "/contact", "destination": "/contact.html" },
-    { "source": "/privacy-policy", "destination": "/privacy-policy.html" },
-    { "source": "/(.*)", "destination": "/index.html" }
-  ]
+  "framework": "nextjs"
 }

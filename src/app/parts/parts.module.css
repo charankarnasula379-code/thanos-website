@@ -1,0 +1,89 @@
+.hero {
+  background: var(--black);
+  color: var(--white);
+  padding-top: calc(var(--header-h) + clamp(3rem, 6vw, 5rem));
+  padding-bottom: clamp(3rem, 6vw, 5rem);
+  border-bottom: 1px solid var(--line-dark);
+}
+.heroGrid {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: clamp(2rem, 4vw, 4rem);
+  align-items: center;
+}
+.title {
+  margin-top: 1.3rem;
+  font-size: clamp(2.1rem, 4.6vw, 3.8rem);
+}
+.lead {
+  margin-top: 1.25rem;
+  font-size: 1.04rem;
+  line-height: 1.7;
+  color: var(--text-muted-light);
+  max-width: 54ch;
+}
+.actions {
+  margin-top: 2rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.9rem;
+}
+.figure {
+  border: 1px solid var(--line-dark);
+  background: var(--ink);
+  overflow: hidden;
+}
+.image { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; }
+.figure figcaption {
+  padding: 0.9rem 1.15rem;
+  font-size: 0.8rem;
+  color: rgba(255, 255, 255, 0.65);
+  border-top: 1px solid var(--line-dark);
+}
+
+.secTitle {
+  margin-top: 1rem;
+  font-size: clamp(1.75rem, 3.2vw, 2.7rem);
+  max-width: 24ch;
+}
+.cards {
+  margin-top: 2.5rem;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+.card {
+  padding: 1.8rem;
+  border: 1px solid var(--line-light);
+  background: var(--white);
+  border-top: 3px solid var(--orange);
+}
+.num {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  color: var(--orange);
+  margin-bottom: 1rem;
+}
+.card h3 { font-size: 1.2rem; line-height: 1.2; }
+.card p { margin-top: 0.8rem; font-size: 0.94rem; color: var(--text-muted-dark); }
+
+.formLayout {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: clamp(2rem, 4vw, 4rem);
+  align-items: start;
+}
+.direct { margin-top: 1.5rem; font-size: 0.95rem; color: var(--text-muted-dark); }
+.direct a { color: var(--black); font-weight: 600; text-decoration: underline; }
+.formBox {
+  background: var(--white);
+  border: 1px solid var(--line-light);
+  padding: clamp(1.5rem, 3vw, 2.5rem);
+}
+
+@media (max-width: 960px) {
+  .heroGrid, .cards, .formLayout { grid-template-columns: 1fr; }
+}

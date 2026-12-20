@@ -1,0 +1,24 @@
+.wrap {
+  min-height: 75vh;
+  display: flex;
+  align-items: center;
+  background: var(--black);
+  color: var(--white);
+  padding-top: calc(var(--header-h) + 3rem);
+  padding-bottom: 4rem;
+}
+.title {
+  margin-top: 1.25rem;
+  font-size: clamp(2.2rem, 5vw, 4.2rem);
+}
+.desc {
+  margin-top: 1.2rem;
+  max-width: 52ch;
+  color: var(--text-muted-light);
+}
+.actions {
+  margin-top: 2rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.9rem;
+}

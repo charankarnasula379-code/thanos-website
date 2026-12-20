@@ -1,29 +1,16 @@
-# Logs
-*.log
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-
-# Dependencies
-node_modules/
-
-# Build output (kept in the repository so the prerendered HTML files are deployable)
-dist-server/
-dist-ssr/
-.vite/
-
-# QA screenshots
-qa-screens/
-
-# Editor / OS
-.DS_Store
-Thumbs.db
-.idea/
-.vscode/
-
-# Environment
-.env*
-!.env.example
-
-# Vercel
-.vercel/
+node_modules
+.next
+out
+next-env.d.ts
+*.tsbuildinfo
+.env
+.env.local
+.env*.local
+.vercel
+# python tooling
+tools/.venv
+tools/__pycache__
+tools/_site
+tools/_*.png
+tools/_*.jpg
+tools/_*.py

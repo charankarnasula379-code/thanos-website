@@ -1,63 +1,42 @@
-# THANOS Technologies — Website
+# THANOS Technologies — Company Website Redesign
 
-A React + Vite recreation of the THANOS Technologies website, built around the original
-content, product specifications, imagery and typography.
+Premium aerospace & unmanned systems marketing website for **THANOS Technologies Private Limited** (*Designed & Built in India · Since 2016*).
 
 ## Stack
 
-- React 18
-- React Router 6
-- Vite 5
-- Plain CSS (`src/styles/site.css`)
+- **Framework:** Next.js 16 (App Router), React 19, TypeScript
+- **Styling:** CSS Modules + custom design tokens (`#FFFFFF`, `#FC5500`, `#000000`), Space Grotesk & Inter via `next/font/google`
+- **Data:** Centralised in `src/data/products.ts` and `src/data/company.ts`
 
-## Local development
+## Getting Started
 
 ```bash
 npm install
 npm run dev
 ```
 
-The development server runs at **http://localhost:3000** (`strictPort: true`).
-
-## Production build
+Build and verify:
 
 ```bash
+npm run typecheck
+npm run lint
 npm run build
-npm run preview
 ```
 
-The build is written to `dist/`.
+## Enquiry Form Backend Integration
 
-## Deployment
+`src/app/api/enquiry/route.ts` validates enquiries on the server and **never reports fake success**.
+Copy `.env.example` to `.env.local` and configure one of:
 
-The project is configured for Vercel. `vercel.json` rewrites all routes to `index.html` so
-React Router paths such as `/products/syena-h10i` resolve correctly.
+1. **Resend HTTPS API:** `RESEND_API_KEY`, `ENQUIRY_FROM_EMAIL`, `ENQUIRY_TO_EMAIL` (optional `ENQUIRY_CC_EMAIL`)
+2. **Webhook (Zapier / Make / n8n / CRM):** `ENQUIRY_WEBHOOK_URL` (optional `ENQUIRY_WEBHOOK_SECRET`)
 
-```bash
-vercel --prod
-```
+If neither is configured, the API returns HTTP `503` (`NOT_CONFIGURED`) and the form directs visitors to `sales@thanos.in`, `contact@thanos.in`, or `+91 9154370050`.
 
-## Structure
+## Image Pipeline
 
-```
-src/
-  components/        Header, footer, layout, heroes, cards
-  data/products.js   Product catalogue and specifications
-  pages/             All site pages, including 12 product detail pages
-  styles/site.css    Design system and responsive rules
-public/assets/       Original downloaded imagery and hero video
-```
-
-## Content and assets
-
-Imagery and video are stored locally in `public/assets/` and were sourced from the original
-THANOS site. Product names, specifications, contact details and company information are
-preserved from the source pages. The four concept images used on the service pages
-(`custom-design-ai.jpg`, `contract-manufacturing-option-b.png`, `design-lab-concept.jpg`,
-`manufacturing-lab-concept.jpg`) are original site assets and are presented as conceptual
-visuals, not photographs of THANOS premises.
-
-The contact form intentionally has no backend. It composes a prefilled email in the visitor's
-mail application and states that plainly in the interface.
-
-See `RECREATION-REPORT.md` for the full audit, asset mapping, QA results and limitations.
+- Original catalogue PDF and raw alpha-channel extractions: `assets-source/catalogue/`
+- Official site reference assets: `assets-source/official-site/`
+- Lossless edited PNG masters: `assets-edited/products/`
+- Optimised website WebP assets: `public/images/products/`, `public/images/hero/`, `public/images/company/`, `public/images/brand/`
+- Reproducible scripts: `tools/extract_catalogue.py`, `tools/process_products.py`, `tools/make_hero.py`, `tools/finalize_brand_assets.py`

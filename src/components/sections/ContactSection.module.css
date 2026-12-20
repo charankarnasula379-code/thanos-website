@@ -1,0 +1,173 @@
+.grid {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: clamp(1.75rem, 3.5vw, 3.5rem);
+  align-items: start;
+}
+
+.panel {
+  background: var(--black);
+  color: var(--white);
+  padding: clamp(1.75rem, 3vw, 2.75rem);
+  border-top: 3px solid var(--orange);
+}
+.panelEyebrow {
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: var(--orange);
+}
+.panelTitle {
+  margin-top: 0.65rem;
+  font-size: clamp(1.45rem, 2.2vw, 1.9rem);
+  color: var(--white);
+}
+
+.list {
+  margin-top: 2rem;
+  display: grid;
+  gap: 1.35rem;
+}
+.list li {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+  padding-bottom: 1.25rem;
+  border-bottom: 1px solid var(--line-dark);
+}
+.list li:last-child { padding-bottom: 0; border-bottom: 0; }
+.list svg {
+  width: 1.2rem;
+  height: 1.2rem;
+  color: var(--orange);
+  margin-top: 0.2rem;
+  flex: none;
+}
+.itemLabel {
+  display: block;
+  font-size: 0.66rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.56);
+  margin-bottom: 0.3rem;
+}
+.list a {
+  color: var(--white);
+  font-size: 0.98rem;
+  transition: color 0.25s var(--ease);
+}
+.list a:hover { color: var(--orange); }
+.stack { display: flex; flex-direction: column; gap: 0.2rem; }
+.address {
+  font-style: normal;
+  font-size: 0.96rem;
+  line-height: 1.55;
+  color: rgba(255, 255, 255, 0.88);
+  display: flex;
+  flex-direction: column;
+}
+
+.waWrap {
+  margin-top: 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--line-dark);
+}
+.waBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  width: 100%;
+  min-height: 3.2rem;
+  padding: 0.85rem 1.4rem;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  color: var(--white);
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  transition: background-color 0.3s var(--ease), border-color 0.3s var(--ease), color 0.3s var(--ease);
+}
+.waBtn svg { width: 1.2rem; height: 1.2rem; color: var(--orange); transition: color 0.3s var(--ease); }
+.waBtn:hover { background: var(--orange); border-color: var(--orange); color: var(--black); }
+.waBtn:hover svg { color: var(--black); }
+
+/* ---------- form ---------- */
+.formWrap {
+  background: var(--white);
+  border: 1px solid var(--line-light);
+  padding: clamp(1.75rem, 3vw, 2.75rem);
+}
+.form { display: grid; gap: 1.35rem; }
+.trap { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+
+.row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+.field { display: flex; flex-direction: column; gap: 0.5rem; }
+.field label {
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--black);
+}
+.field label span { color: var(--orange); }
+.field input,
+.field select,
+.field textarea {
+  width: 100%;
+  padding: 0.9rem 1rem;
+  background: var(--paper);
+  border: 1px solid rgba(0, 0, 0, 0.18);
+  border-radius: 0;
+  color: var(--black);
+  font-size: 0.96rem;
+  transition: border-color 0.25s var(--ease), background-color 0.25s var(--ease);
+}
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+  outline: none;
+  background: var(--white);
+  border-color: var(--orange);
+}
+.field input[aria-invalid="true"],
+.field select[aria-invalid="true"],
+.field textarea[aria-invalid="true"] {
+  border-color: #c82300;
+}
+.field textarea { resize: vertical; min-height: 8.5rem; }
+.fieldError { font-size: 0.82rem; color: #b51f00; }
+
+.submitRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem 1.5rem;
+  padding-top: 0.25rem;
+}
+.note { font-size: 0.84rem; color: var(--text-muted-dark); max-width: 34ch; }
+
+.banner {
+  padding: 1rem 1.15rem;
+  font-size: 0.92rem;
+  line-height: 1.55;
+  border-left: 3px solid currentColor;
+}
+.bannerOk   { background: #eef7f0; color: #165226; }
+.bannerInfo { background: #fff5ee; color: #7a2a00; border-left-color: var(--orange); }
+.bannerErr  { background: #fdf0ee; color: #8c1a00; }
+.bannerLinks { margin-top: 0.55rem; font-size: 0.86rem; }
+.bannerLinks a { text-decoration: underline; font-weight: 600; }
+
+@media (max-width: 960px) {
+  .grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 600px) {
+  .row { grid-template-columns: 1fr; }
+}
