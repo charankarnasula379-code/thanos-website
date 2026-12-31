@@ -96,12 +96,19 @@ export function MotionHero() {
       section.style.setProperty("--compact-nav-opacity", String(compact));
       section.style.setProperty("--wash-opacity", String(wash * 0.96));
 
-      for (let index = 0; index < FEATURED.length; index += 1) {
-        const value = pulse(progress, [0.29, 0.58, 0.82][index], [0.19, 0.18, 0.16][index]);
+      const featureValues = [
+        pulse(progress, 0.29, 0.19),
+        pulse(progress, 0.58, 0.18),
+        pulse(progress, 0.82, 0.16),
+      ];
+      featureValues.forEach((value, index) => {
         section.style.setProperty(`--feature-${index + 1}-opacity`, String(value));
         section.style.setProperty(`--feature-${index + 1}-y`, `${(1 - value) * 34}px`);
         section.style.setProperty(`--feature-${index + 1}-scale`, String(0.96 + value * 0.04));
-      }
+      });
+      const actionVisibility = Math.max(...featureValues);
+      section.style.setProperty("--feature-action-opacity", String(actionVisibility));
+      section.style.setProperty("--feature-action-y", `${(1 - actionVisibility) * 34}px`);
     };
 
     const schedule = () => {
@@ -205,7 +212,7 @@ export function MotionHero() {
         <div className={styles.featureAction}>
           <span>Featured work</span>
           <Link href="/#products">Make one like this <span aria-hidden="true">↗</span></Link>
-          <button type="button" aria-label="Dismiss featured preview" onClick={(event) => {
+          <button type="button" aria-label="Close featured action" onClick={(event) => {
             const layer = event.currentTarget.closest(`.${styles.featureAction}`);
             layer?.classList.add(styles.dismissed);
           }}>×</button>
