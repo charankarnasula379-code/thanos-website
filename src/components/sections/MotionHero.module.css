@@ -325,8 +325,8 @@
   font-size: 0.85rem;
   backdrop-filter: blur(18px);
   pointer-events: auto;
-  opacity: var(--feature-1-opacity, 0);
-  transform: translateY(var(--feature-1-y, 34px));
+  opacity: var(--feature-action-opacity, 0);
+  transform: translateY(var(--feature-action-y, 34px));
 }
 
 .featureAction > span {
