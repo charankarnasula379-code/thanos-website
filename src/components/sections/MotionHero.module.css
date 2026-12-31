@@ -61,7 +61,6 @@
   position: absolute;
   left: calc(57% + var(--card-x, 0px));
   top: calc(75% + var(--card-y, 0px));
-  z-index: calc(20 + var(--card-order, 0));
   display: flex;
   flex-direction: column;
   width: clamp(184px, 17.4vw, 292px);
@@ -324,7 +323,7 @@
   font-family: var(--font-inter), Inter, Arial, sans-serif;
   font-size: 0.85rem;
   backdrop-filter: blur(18px);
-  pointer-events: auto;
+  pointer-events: var(--feature-action-pointer, none);
   opacity: var(--feature-action-opacity, 0);
   transform: translateY(var(--feature-action-y, 34px));
 }
@@ -378,7 +377,7 @@
   min-height: 94px;
   padding: 0 clamp(1.5rem, 2.2vw, 2.4rem);
   opacity: var(--full-nav-opacity);
-  pointer-events: auto;
+  pointer-events: var(--full-nav-pointer, auto);
   transition: opacity 180ms linear;
 }
 
@@ -490,6 +489,7 @@
   box-shadow: 0 12px 38px rgba(0, 0, 0, 0.34);
   backdrop-filter: blur(22px) saturate(125%);
   opacity: var(--compact-nav-opacity);
+  pointer-events: var(--compact-nav-pointer, none);
   transform: translateX(-50%);
   transition: opacity 180ms linear;
 }
@@ -636,6 +636,7 @@
 
   .compactNav {
     opacity: 1;
+    pointer-events: auto;
   }
 
   .deck {
