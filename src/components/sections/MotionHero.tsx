@@ -94,6 +94,8 @@ export function MotionHero() {
       section.style.setProperty("--copy-opacity", String(1 - reveal * 0.88));
       section.style.setProperty("--full-nav-opacity", String(1 - compact));
       section.style.setProperty("--compact-nav-opacity", String(compact));
+      section.style.setProperty("--full-nav-pointer", compact > 0.98 ? "none" : "auto");
+      section.style.setProperty("--compact-nav-pointer", compact > 0.02 ? "auto" : "none");
       section.style.setProperty("--wash-opacity", String(wash * 0.96));
 
       const featureValues = [
@@ -109,6 +111,7 @@ export function MotionHero() {
       const actionVisibility = Math.max(...featureValues);
       section.style.setProperty("--feature-action-opacity", String(actionVisibility));
       section.style.setProperty("--feature-action-y", `${(1 - actionVisibility) * 34}px`);
+      section.style.setProperty("--feature-action-pointer", actionVisibility > 0.02 ? "auto" : "none");
     };
 
     const schedule = () => {
@@ -139,7 +142,7 @@ export function MotionHero() {
               "--card-x": `${offset * 53}px`,
               "--card-y": `${Math.abs(offset) * 4.5}px`,
               "--card-angle": `${offset * 5.05}deg`,
-              "--card-order": index,
+              zIndex: 20 + index,
               "--card-tone": card.tone,
             } as CSSProperties;
 
